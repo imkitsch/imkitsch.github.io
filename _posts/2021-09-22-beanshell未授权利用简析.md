@@ -31,7 +31,7 @@ tags: [用友, beanshell]
 | load() | 加载或序列化对象到文件中 |
 | save() | 保存序列化对象到文件中 |
 
-[beanshell官方文档](http://www.beanshell.org/manual/bshcommands.html#load)
+[beanshell官方文档](https://www.beanshell.org/manual/bshcommands.html#load)
 
 ## 读取数据库密码
 
