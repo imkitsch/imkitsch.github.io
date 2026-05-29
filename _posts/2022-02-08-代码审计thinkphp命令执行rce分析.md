@@ -2,7 +2,7 @@
 layout: post
 title: "代码审计thinkphp命令执行rce分析"
 date: 2022-02-08 00:00:00 +0800
-categories: [黑客, 代码审计, 漏洞分析]
+categories: [黑客, 代码审计]
 tags: [thinkphp]
 ---
 

@@ -2,7 +2,7 @@
 layout: post
 title: "vulnstack靶场-day-1"
 date: 2021-03-17 00:00:00 +0800
-categories: [靶场, 红队]
+categories: [红队,靶场]
 tags: [靶场]
 ---
 

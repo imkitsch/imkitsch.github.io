@@ -2,7 +2,7 @@
 layout: post
 title: "f5杯eazy-unserialize-wp"
 date: 2021-02-24 00:00:00 +0800
-categories: [ctf, wp]
+categories: [wp]
 tags: [ctf, f5杯]
 ---
 
